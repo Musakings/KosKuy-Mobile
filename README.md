@@ -3,6 +3,7 @@
 Aplikasi mobile **KosKuy** berbasis **Flutter** untuk pencarian kos, pemesanan kamar, *thrift checkout*, monitoring kamar untuk *owner*, dan chat real-time.
 
 ## Repository & Demo Terkait
+- **Download APK (v1.0.0):** [GitHub Releases](https://github.com/Musakings/KosKuy-Mobile/releases/latest)
 - **Backend & Web (Laravel):** [Musakings/KosKuy](https://github.com/Musakings/KosKuy)
 - **Live Web / API (Wasmer):** [https://koskuy.wasmer.app](https://koskuy.wasmer.app)
 - **API Base URL:** `https://koskuy.wasmer.app/api/v1`
@@ -30,11 +31,8 @@ flutter pub get
 flutter run
 
 # Jalankan integration test
-
 flutter test test/p12_integration_test.dart
 
 # Build release APK
 flutter build apk --release
 ```
-## Download APK
-Unduh versi rilis terbaru melalui halaman [GitHub Releases](https://github.com/Musakings/KosKuy-Mobile/releases/latest).
