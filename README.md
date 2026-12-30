@@ -30,8 +30,11 @@ flutter pub get
 flutter run
 
 # Jalankan integration test
+
 flutter test test/p12_integration_test.dart
 
 # Build release APK
 flutter build apk --release
 ```
+## Download APK
+Unduh versi rilis terbaru melalui halaman [GitHub Releases](https://github.com/Musakings/KosKuy-Mobile/releases/latest).
